@@ -101,7 +101,7 @@
 var blockchain_2_0 = {
   id: "blockchain_2_0",
   obj: "https://starblast.data.neuronality.com/mods/objects/plane.obj",
-  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-TAUR-Edition/0d2989a81ad2a78a637937d37e86899b7bc92890/Objects/Bases%20(80)/Blockchain_2_0.png",
+  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-TAUR-Edition/0d2989a81ad2a78a637937d37e86899b7bc92890/Objects/Bases%20(80)/Blockchain_2_0.pn",
   transparent: true
 }
 
