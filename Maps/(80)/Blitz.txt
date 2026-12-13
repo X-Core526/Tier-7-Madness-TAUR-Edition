@@ -96,7 +96,7 @@
 var blitz = {
   id: "blitz",
   obj: "https://starblast.data.neuronality.com/mods/objects/plane.obj",
-  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-TAUR-Edition/37a5e5e54441c5732d939bf0b6d16c3ba101f91f/Objects/Bases%20(80)/Blitz.png",
+  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-TAUR-Edition/37a5e5e54441c5732d939bf0b6d16c3ba101f91f/Objects/Bases%20(80)/Blitz.pn",
   transparent: true
 }
 
