@@ -1,0 +1,29 @@
+  var matrix_grid_red = {
+  id: "matrix_grid_red",
+  obj: "https://starblast.data.neuronality.com/mods/objects/plane.obj",
+  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-TAUR-Edition/969fad1b818cd460fa14e095b8ef3848cb8225f5/Objects/matrix-grid-red.png",
+  transparent: true
+}
+
+  game.setObject({
+    id:"matrix_grid_red", 
+    type: matrix_grid_red,
+    position: {x:0, y:0,z:-15}, 
+    scale: {x:150,y:150,z:1}, 
+    rotation: {x:Math.PI,y:0,z:0}
+  });
+
+  var matrix_grid_blue = {
+  id: "matrix_grid_blue",
+  obj: "https://starblast.data.neuronality.com/mods/objects/plane.obj",
+  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-TAUR-Edition/969fad1b818cd460fa14e095b8ef3848cb8225f5/Objects/matrix-grid-blue.png",
+  transparent: true
+}
+
+  game.setObject({
+    id:"matrix_grid_blue", 
+    type: matrix_grid_blue,
+    position: {x:0, y:0,z:-15}, 
+    scale: {x:150,y:150,z:1}, 
+    rotation: {x:Math.PI,y:0,z:0}
+  });
