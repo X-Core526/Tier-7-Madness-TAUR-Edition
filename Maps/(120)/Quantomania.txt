@@ -134,8 +134,8 @@
   },
 ];
 
-var quanatomania = {
-  id: "quanatomania",
+var quantomania = {
+  id: "quantomania",
   obj: "https://starblast.data.neuronality.com/mods/objects/plane.obj",
   emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-TAUR-Edition/fab85c75f5ee1f0c1fe09bd9e8325f413e67e4a0/Objects/Bases%20(100)/Quantomania.png",
   transparent: true
