@@ -139,7 +139,7 @@ game.setObject({
   type: {
     id: "quantomania",
     obj: "https://starblast.data.neuronality.com/mods/objects/plane.obj",
-    emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-TAUR-Edition/fab85c75f5ee1f0c1fe09bd9e8325f413e67e4a0/Objects/Bases%20(100)/Quantomania.png",
+    emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-TAUR-Edition/fab85c75f5ee1f0c1fe09bd9e8325f413e67e4a0/Objects/Bases%20(120)/Quantomania.png",
     transparent: true
   },
   position: {x:0, y:0, z:-25},
