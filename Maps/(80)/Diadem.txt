@@ -96,7 +96,7 @@
 var diadem = {
   id: "diadem",
   obj: "https://starblast.data.neuronality.com/mods/objects/plane.obj",
-  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-TAUR-Edition/475820e7cadfc7647556846bd8901177f23d0993/Objects/Bases%20(80)/Diadem.png",
+  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-2.0/475820e7cadfc7647556846bd8901177f23d0993/Objects/Bases%20(80)/Diadem.png",
   transparent: true
 }
 
