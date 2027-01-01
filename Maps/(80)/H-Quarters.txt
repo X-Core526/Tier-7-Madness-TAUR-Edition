@@ -96,7 +96,7 @@
 var h_quarters = {
   id: "h_quarters",
   obj: "https://starblast.data.neuronality.com/mods/objects/plane.obj",
-  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-TAUR-Edition/ad02a70a3bf15431fa3e48f7a885581832682900/Objects/Bases%20(80)/H-Quarters.png",
+  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-2.0/ad02a70a3bf15431fa3e48f7a885581832682900/Objects/Bases%20(80)/H-Quarters.png",
   transparent: true
 }
 
