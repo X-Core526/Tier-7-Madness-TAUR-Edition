@@ -101,7 +101,7 @@
 var rampart = {
   id: "rampart",
   obj: "https://starblast.data.neuronality.com/mods/objects/plane.obj",
-  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-TAUR-Edition/6b7528d306967bcbc12ff67cb519b44dc93ec765/Objects/Bases%20(80)/Rampart.png",
+  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-2.0/6b7528d306967bcbc12ff67cb519b44dc93ec765/Objects/Bases%20(80)/Rampart.png",
   transparent: true
 }
 
