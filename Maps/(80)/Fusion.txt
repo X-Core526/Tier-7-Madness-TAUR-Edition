@@ -96,7 +96,7 @@
 var fusion = {
   id: "fusion",
   obj: "https://starblast.data.neuronality.com/mods/objects/plane.obj",
-  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-TAUR-Edition/9ad4c483292a77c54a4d0219fbc9b099fa31fdcc/Objects/Bases%20(80)/Fusion.png",
+  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-2.0/9ad4c483292a77c54a4d0219fbc9b099fa31fdcc/Objects/Bases%20(80)/Fusion.png",
   transparent: true
 }
 
