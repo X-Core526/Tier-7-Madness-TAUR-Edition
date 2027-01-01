@@ -96,7 +96,7 @@
 var cubism = {
   id: "cubism",
   obj: "https://starblast.data.neuronality.com/mods/objects/plane.obj",
-  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-TAUR-Edition/ef82fba3f17aba42669de368d2402cb31fab1348/Objects/Bases%20(80)/Cubism.png",
+  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-2.0/ef82fba3f17aba42669de368d2402cb31fab1348/Objects/Bases%20(80)/Cubism.png",
   transparent: true
 }
 
