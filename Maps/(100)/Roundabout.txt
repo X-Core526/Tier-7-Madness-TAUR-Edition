@@ -121,7 +121,7 @@
 var roundabout = {
   id: "roundabout",
   obj: "https://starblast.data.neuronality.com/mods/objects/plane.obj",
-  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-TAUR-Edition/5b238681e7656a6df376c2a083f3dafece923ba7/Objects/Bases%20(100)/Roundabout.png",
+  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-2.0/5b238681e7656a6df376c2a083f3dafece923ba7/Objects/Bases%20(100)/Roundabout.png",
   transparent: true
 }
 
