@@ -96,7 +96,7 @@
 var tesseractum = {
   id: "tesseractum",
   obj: "https://starblast.data.neuronality.com/mods/objects/plane.obj",
-  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-TAUR-Edition/2eacab5131114569331eb782bc7fc15e1bf55cd0/Objects/Bases%20(80)/Tesseractum.png",
+  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-2.0/2eacab5131114569331eb782bc7fc15e1bf55cd0/Objects/Bases%20(80)/Tesseractum.png",
   transparent: true
 }
 
