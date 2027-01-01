@@ -96,7 +96,7 @@
 var boxes_3_0 = {
   id: "boxes_3_0",
   obj: "https://starblast.data.neuronality.com/mods/objects/plane.obj",
-  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-TAUR-Edition/cf7b846a3e94df83fd42f15ebe113d4e16bddefe/Objects/Bases%20(80)/Boxes%203.0.png",
+  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-2.0/cf7b846a3e94df83fd42f15ebe113d4e16bddefe/Objects/Bases%20(80)/Boxes%203.0.png",
   transparent: true
 }
 
