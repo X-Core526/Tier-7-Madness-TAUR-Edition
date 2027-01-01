@@ -96,7 +96,7 @@
 var fangs = {
   id: "fangs",
   obj: "https://starblast.data.neuronality.com/mods/objects/plane.obj",
-  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-TAUR-Edition/6fb1be4a6434fa93473fa551c45b5d14a00b5c23/Objects/Bases%20(80)/Fangs.png",
+  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-2.0/6fb1be4a6434fa93473fa551c45b5d14a00b5c23/Objects/Bases%20(80)/Fangs.png",
   transparent: true
 }
 
