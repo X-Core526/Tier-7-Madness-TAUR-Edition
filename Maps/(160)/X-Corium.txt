@@ -176,7 +176,7 @@
 var x_corium = {
   id: "x_corium",
   obj: "https://starblast.data.neuronality.com/mods/objects/plane.obj",
-  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-TAUR-Edition/7086ca8ea1dfab99dbc449783df30ca86d241e5d/Objects/Bases%20(160)/X-Corium.png",
+  emissive: "https://raw.githubusercontent.com/X-Core526/Tier-7-Madness-2.0/7086ca8ea1dfab99dbc449783df30ca86d241e5d/Objects/Bases%20(160)/X-Corium.png",
   transparent: true
 }
 
